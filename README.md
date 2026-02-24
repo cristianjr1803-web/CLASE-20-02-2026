@@ -1,6 +1,8 @@
 # CLASE-20-02-2026
 CLASE DE BIOINFORMÁTICA Práctica con dplyr, tidyr y ggplot2
 ==========================================
+ base=read.csv("genes2.csv")
+> base
 
 BASE DE DATOS: Expresión génica (10,000 filas)
 
@@ -95,3 +97,33 @@ reto7_mod <- base %>%
 +                 values_from = Promedio)
 > 
 > reto7_mod
+
+Reto 8: Regresar la tabla anterior a formato largo.
+
+reto8 <-base %>% pivot_longer(Tratamiento)
+> reto8
+
+Reto 9: Separar la variable Sample_ID en Tejido, Tiempo y Replica.
+
+NIVEL 4 – Análisis avanzado
+
+Reto 10: Identificar genes con: - Expresión media > 15 TPM - Bajo estrés
+alto - En al menos 2 tejidos
+
+Reto 11: ¿Cuál combinación Tratamiento–Tejido produce mayor varianza?
+
+Reto 12: Generar tabla con: - Media por Gene - Media global - Diferencia
+respecto a la media global
+
+NIVEL 5 – Visualización con ggplot2
+
+Reto 13: Graficar la distribución de expresión (histograma) general.
+
+Reto 14: Hacer boxplot de expresión por Tratamiento.
+
+Reto 15: Hacer boxplot de expresión por Estrés, coloreado por
+Tratamiento.
+
+Reto 16: Graficar media de expresión por Tratamiento (usar datos
+resumidos).
+dame el codigo para hacer el reto 9-16
